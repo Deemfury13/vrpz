@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Система управління завданнями</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Система управління навчальними завданнями</h1>
+        <div class="task-form">
+            <input type="text" id="taskTitle" placeholder="Назва завдання">
+            <input type="text" id="taskDescription" placeholder="Опис завдання">
+            <input type="date" id="taskDueDate">
+            <select id="taskPriority">
+                <option value="Низький">Низький</option>
+                <option value="Середній">Середній</option>
+                <option value="Високий">Високий</option>
+            </select>
+            <button id="addTaskBtn">Додати завдання</button>
+        </div>
+
+        <div class="filters">
+            <button data-filter="all" class="filter-btn active">Всі</button>
+            <button data-filter="active" class="filter-btn">Активні</button>
+            <button data-filter="completed" class="filter-btn">Виконані</button>
+        </div>
+
+        <ul id="taskList" class="task-list"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
